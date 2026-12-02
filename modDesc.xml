@@ -35,7 +35,7 @@ Everything is explained in the game's Help menu under Searchables.
 
 Changelog 1.8.2.8:
 - Fixed: model names such as T7, 6M or L 538 are found by name; t, l and m only filter with a comparison or a range (t>7, 6-9m).
-- Fixed: a number typed on the map no longer matches numbers in result labels (fuel, litres, price).
+- Fixed: a number typed on the map no longer matches numbers in result labels (fuel, liters, price).
 - Numbers can be typed with a decimal comma (width>4,5).
 - Fixed: the search box showed the pen and the X at the same time.]]></en>
         <de><![CDATA[Beschreibung: Fügt Suchfelder im Shop, im Baumenü, auf der Karte und unter Einstellungen > Steuerung hinzu. Feld anklicken und tippen: Die Liste aktualisiert sich beim Tippen. Den Shop nach Name und technischen Daten filtern, Gebäude nach Produkt finden und auf der Karte eigene Fahrzeuge, Felder, Verkaufsstellen und Land finden.

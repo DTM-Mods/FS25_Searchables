@@ -29,4 +29,5 @@ jobs:
       # Settings for this mod (all optional, see DTM-Mods/.github ci/README.md):
       zip-name: FS25_DTMSearchables  # the mod's real zip name (ModHub already has an FS25_Searchables.zip)
       # max-files: 0                 # no GIANTS ModHub 128-file limit (big mods that never go to ModHub)
-      test-command: pip install --quiet lupa && python tests/test_offline.py
+      test-command: python tests/test_offline.py   # offline tests (CI installs lupa)
+      spec-check: strict             # docs/specs: every requirement needs a test naming its ID, or [manual] / [todo]
