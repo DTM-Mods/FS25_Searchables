@@ -40,7 +40,7 @@ What a search on the map (and `wmsFind`) finds, how each result is named and wha
 
 ## Stock
 - **FIND-020** The farm's pallets (also tree sapling pallets), big bags and bales lying around. Bales kept hidden inside
-  a storage, objects that don't need saving, shop previews and other farms' items are left out.
+  a storage, bales that don't need saving, shop previews and other farms' items are left out.
 - **FIND-021** Each is named "<fill type> (<kind>) - <liters> L" ("Empty (Pallet)" when empty) and found by its fill
   type's title and name, its kind, and `round` or `square` for bales.
 
@@ -56,12 +56,13 @@ What a search on the map (and `wmsFind`) finds, how each result is named and wha
 ## Stored goods
 - **FIND-040** `stored <goods>` (also `storage`, or the word in the player's language) lists the farm's storages
   holding more than 0.5 l of the goods named by the other words (everything stored when there are none), each as
-  "<storage>: <goods> <liters> l"; capacity filters work on the amount (`stored wheat l>10000`).
+  "<storage>: <goods> <liters> l"; capacity filters work on the amount (`stored wheat l>10000`); left-out words don't apply. Goods are found like
+  for selling (FIND-052).
 
 ## Where to sell
 - **FIND-050** `sell <goods>` (or the word in the player's language) lists the selling points the game's price list
   shows (not hidden ones, not a farm's own unloading points) that buy the goods named by the other words for more
-  than 0: "<station>: <goods> <price> / 1000 l".
+  than 0: "<station>: <goods> <price> / 1000 l". Filters and left-out words don't apply to it.
 - **FIND-051** The best price for each kind of goods is marked "(best price)".
 - **FIND-052** Goods are found by their title and name; goods the price list doesn't show don't count. A search that
   contains "for sale" (or its translation) is never a selling search.

@@ -48,8 +48,9 @@ are in English only.
   target; without markers it answers "No markers. Use wmsFind or wmsShow first.", for a number out of range
   "Pick a number from 1 to <n>."
 - **CMD-019** `wmsFind <text>` (all its arguments) runs the map search, marks the results and prints them nearest
-  first, answering "<n> match(es) for '<text>', marked on the map. Use 'wmsTarget <number>' to navigate to one."; with
-  no match "Nothing matching '<text>'.", without text its usage.
+  first, answering "<n> match(es) for '<words>', marked on the map. Use 'wmsTarget <number>' to navigate to one."; with
+  no match "Nothing matching '<words>'.", without text its usage. `<words>` is the text's words, lowercase, joined by
+  single spaces.
 - **CMD-020** `wmsField <n>` (a field's number or name) prints what the ground of the field says and answers
   "  search sees: <label>" ("(nothing)" without one); an unknown field answers "No field <n>. Usage: wmsField <field
   number>", a field without a position "Could not read field <n> (no position)".

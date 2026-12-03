@@ -41,8 +41,8 @@ the help state.
   construction screen "Construction screen not found, ...", a missing controls page (or one without its list
   functions) "Controls settings page not found, ...", a missing map element "In-game map not found, ...". A missing
   GUI, help manager, in-game menu or player input logs nothing.
-- **MOD-015** On a dedicated server (no GUI) nothing is styled and no specs are read in the background; the console
-  search still works.
+- **MOD-015** On a dedicated server nothing is styled (the GUI profiles are not loaded, also when there is a GUI
+  object) and no specs are read in the background; the console search still works.
 
 ## In-game help
 - **MOD-020** The pause menu's Help page gets a "Searchables" chapter (`help/helpLine.xml`) after the map's own help is

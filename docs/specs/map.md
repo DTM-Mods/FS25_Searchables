@@ -24,7 +24,9 @@ is in FIND, the markers in MARK.
   the game's own drawing still runs.
 - **MAP-021** An arrow starts at 160 px and shrinks to 40 px in 900 ms, easing out; the n-th arrow starts (n - 1) x
   40 ms later, at most 400 ms later.
-- **MAP-022** The arrow's tip is 8 px above the marker; once shrunk it bobs up by up to 4 px, once every 1.2 s.
+- **MAP-022** The arrow is centered on the marker with its tip 8 px above it. It bobs up by up to 4 px and back
+  every 0.6 s (half of a 1.2 s wave, never below the 8 px), each arrow's wave 150 ms ahead of the one before; the bob grows with
+  the shrinking, so there is none at the start and the full 4 px once shrunk.
 - **MAP-023** The arrow's place on the map is computed the way the game places its own map hotspots (world position
   through the map's offsets, size and scale).
 - **MAP-024** The arrows look good and are easy to spot on every map zoom. [manual]

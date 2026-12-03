@@ -1092,6 +1092,10 @@ def test_recent_searches():
         eq(table.concat(Searchables.getRecentSearches("shop"), "|"), "c|b|a|FENDT|wool", "BOX-032 read back from the file")
         eq(table.concat(Searchables.getRecentSearches("map"), "|"), "field 12", "BOX-030 per box")
         eq(#Searchables.getRecentSearches("construction"), 0, "BOX-030 a box without searches")
+        -- typed again in another case: moved to the top, not kept twice
+        Searchables.addRecentSearch("construction", "Silo"); Searchables.addRecentSearch("construction", "bakery")
+        Searchables.addRecentSearch("construction", "silo")
+        eq(table.concat(Searchables.getRecentSearches("construction"), "|"), "silo|bakery", "BOX-030 compared in any case")
     ''')
     assert os.path.exists(env.profile + "modSettings/FS25_Searchables.xml"), "BOX-032 the recent searches file was not written"
 
@@ -1343,6 +1347,7 @@ def test_map_console_commands():
         eq(WheresMyStuff:consoleHide(), "Removed 2 map marker(s).", "CMD-016 wmsHide")
         eq(WheresMyStuff:consoleFind("john", "deere"), "1 match(es) for 'john deere', marked on the map. Use 'wmsTarget <number>' to navigate to one.", "CMD-019 wmsFind")
         eq(WheresMyStuff:consoleFind("zzz"), "Nothing matching 'zzz'.", "CMD-019 wmsFind without a match")
+        eq(WheresMyStuff:consoleFind("ZZZ", "", "Yyy"), "Nothing matching 'zzz yyy'.", "CMD-019 the answer quotes the words, lowercase")
         eq(WheresMyStuff:consoleField("5"), "  search sees: Wheat, ready to harvest, needs lime", "CMD-020 wmsField")
         eq(WheresMyStuff:consoleField("77"), "No field 77. Usage: wmsField <field number>", "CMD-020 wmsField unknown")
         -- a spectator has no farm
@@ -1682,6 +1687,11 @@ def test_shop_search_action_and_menu_buttons():
         box:captureInput()
         InGameMenu.assignMenuButtonInfo(InGameMenu.new())
         eq(calls("InGameMenu.assignMenuButtonInfo"), 1, "BOX-040 other menus are not held back")
+
+        -- typing that ends without a held registration registers nothing
+        box:releaseInput(); ShopMenu.update(menu, 16)
+        box:captureInput(); ShopMenu.update(menu, 16); box:releaseInput(); ShopMenu.update(menu, 16)
+        eq(calls("ShopMenu.updateButtonsPanel"), 1, "BOX-040 nothing held, nothing registered when typing ends")
 
         -- the action is missing (modDesc not loaded as expected): nothing registered, no error
         box:releaseInput()
@@ -2025,6 +2035,14 @@ def test_dedicated_server():
         -- console searches still work (without a camera: unsorted)
         print = function() end
         eq(WheresMyStuff:consoleFind("wool"), "2 match(es) for 'wool', marked on the map. Use 'wmsTarget <number>' to navigate to one.", "MOD-015 CMD-019 wmsFind")
+        for i = #LISTENERS, 1, -1 do LISTENERS[i]:deleteMap() end
+    ''')
+    # a dedicated server that has a GUI object all the same: still nothing styled
+    env = Env(STORE, WORLD, before="g_dedicatedServer = {}")
+    env.run('''
+        for _, listener in ipairs(LISTENERS) do listener:loadMap("map") end
+        eq(PROFILES_LOADED, nil, "MOD-015 no GUI profiles on a dedicated server, also with a GUI object")
+        eq(calls("loadProfiles"), 0, "MOD-015 the profiles are not loaded")
         for i = #LISTENERS, 1, -1 do LISTENERS[i]:deleteMap() end
     ''')
 
@@ -2524,6 +2542,19 @@ def test_map_arrows():
         g_time = 1350
         IngameMapElement.draw(mapElement)
         near(OVERLAYS[40].y, mapY + 8 / 1080 + 4 / 1080, "MAP-022 bobs up by 4 px")
+        -- the second arrow's wave is 150 ms ahead: an eighth of the period past its top, sin(135 degrees) of 4 px
+        local _, mapY2 = WheresMyStuffMapSearch.worldToScreen(ingameMap, hotspots[2].x, hotspots[2].z)
+        near(OVERLAYS[39].y, mapY2 + 8 / 1080 + 4 * math.sin(0.75 * math.pi) / 1080, "MAP-022 the next arrow 150 ms ahead")
+        -- back down 0.3 s later, and up again after 0.6 s: it bobs up twice per 1.2 s period, never down
+        OVERLAYS = {}; g_time = 1650; IngameMapElement.draw(mapElement)
+        near(OVERLAYS[40].y, mapY + 8 / 1080, "MAP-022 back down after 0.3 s")
+        OVERLAYS = {}; g_time = 1950; IngameMapElement.draw(mapElement)
+        near(OVERLAYS[40].y, mapY + 8 / 1080 + 4 / 1080, "MAP-022 up again 0.6 s after the last top")
+        -- the bob grows with the shrinking: none at the start
+        OVERLAYS = {}; WheresMyStuff.searchStartTime = 5000; g_time = 5000; IngameMapElement.draw(mapElement)
+        near(OVERLAYS[40].w, 160 / 1920, "MAP-021 starts at 160 px")
+        near(OVERLAYS[40].y, mapY + 8 / 1080, "MAP-022 no bob before the shrinking starts")
+        WheresMyStuff.searchStartTime = 0; g_time = 1350
         -- a hidden marker and a marker off the map get no arrow
         OVERLAYS = {}
         hotspots[1].visible = false
@@ -2534,7 +2565,7 @@ def test_map_arrows():
         OVERLAYS = {}
         IngameMapElement.draw(IngameMapElement.new({target = mapFrame}))
         eq(#OVERLAYS, 0, "MAP-020 no map, no arrows")
-        eq(calls("IngameMapElement.draw"), 5, "MAP-020 the game's draw ran every time")
+        eq(calls("IngameMapElement.draw"), 8, "MAP-020 the game's draw ran every time")
 
         -- the size over time: cubic ease-out from 160 to 40 px in 900 ms, later arrows start later (at most 400 ms)
         near(WheresMyStuffMapSearch.getArrowSize(1, 450), 160 - 120 * 0.875, "MAP-021 halfway in time: 87.5% of the way")
@@ -2788,6 +2819,11 @@ def test_find_storage_and_selling_details():
         TEXTS.searchables_forSale = "zu verkaufen"
         eq(found("zu verkaufen $<100k"), "Property 12 (zu verkaufen, $80000, 6.4 ha)", "FIND-052 FIND-070 the translated 'for sale'")
         eq(found("sell wheat for sale"), "", "FIND-052 'for sale' turns off the selling search")
+        -- filters and left-out words don't apply to a selling search, left-out words not to a storage search
+        local bothBuyers = "Grain Elevator: Wheat $250 / 1000 l | Mill: Wheat $500 / 1000 l (best price)"
+        eq(found("sell wheat -mill"), bothBuyers, "FIND-050 left-out words don't apply to selling")
+        eq(found("sell wheat $<300"), bothBuyers, "FIND-050 filters don't apply to selling")
+        eq(found("stored wheat -grain"), "Grain Silo: Wheat 25,000 l", "FIND-040 left-out words don't apply to storage")
     ''')
 
 

@@ -58,7 +58,7 @@ searches under it, and why menu buttons wait while it is typed in.
 ## Menu buttons while typing
 - **BOX-040** While a box of the shop menu or the in-game menu is typed in, that menu's registration of its bottom
   buttons (`assignMenuButtonInfo`) waits: it would land in the text input's input context, which is thrown away when
-  typing ends. When typing ends, the buttons of the current page are registered (`updateButtonsPanel`). Other menus
-  are not held back.
+  typing ends. When typing ends after a held registration, the buttons of the current page are registered
+  (`updateButtonsPanel`) once; typing that ends with nothing held registers nothing. Other menus are not held back.
 - **BOX-041** An owner can be told when typing ends (the construction screen re-registers its actions, BUILD-020).
 - **BOX-042** While a box has the cursor, typed letters don't trigger the menu's hotkeys. [manual]
