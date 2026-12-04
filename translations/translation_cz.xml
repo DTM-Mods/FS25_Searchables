@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Hledání ve stavebním menu"/>
         <text name="searchables_help_construction" text="Vyhledávací pole je vedle seznamu budov. Psaním filtrujete všechny kategorie a karty najednou: silo, dům, skleník. Fungují tu i cenové filtry a dostupné. Budovy se hledají i podle popisu a produktů: hrách najde každou továrnu, která hrách zpracovává nebo vyrábí."/>
         <text name="searchables_help_map_title" text="Hledání na mapě"/>
-        <text name="searchables_help_map_intro" text="Otevřete mapu a pište do pole nahoře. Každý výsledek dostane šipku, která se na něm postupně zmenší. Enter vycentruje mapu na nejbližší z nich."/>
+        <text name="searchables_help_map_intro" text="Otevřete mapu a pište do pole nahoře. 40 nejbližších výsledků dostane šipku, která se na nich postupně zmenší. Enter vycentruje mapu na nejbližší z nich."/>
         <text name="searchables_help_map_find_title" text="Co můžete najít"/>
         <text name="searchables_help_map_find" text="Vaše vozidla (i podle SPZ), balíky, palety, big bagy, budovy, pole a pozemky. Příklady: traktor, vlna, balík, silo, vlastní."/>
         <text name="searchables_help_map_numbers_title" text="Čísla a farmáři"/>
         <text name="searchables_help_map_numbers" text="Napište číslo, třeba 178, a najdete pole nebo pozemek 178. Napište jméno farmáře (NPC) a najdete půdu, kterou ještě vlastní."/>
         <text name="searchables_help_map_list_title" text="Seznam výsledků"/>
-        <text name="searchables_help_map_list" text="Nejbližší výsledky jsou vypsané pod vyhledávacím polem i se vzdáleností. Kliknutím na výsledek na něj posunete mapu; dalším kliknutím z něj uděláte cíl navigace."/>
+        <text name="searchables_help_map_list" text="Nejbližší výsledky jsou vypsané pod vyhledávacím polem i se vzdáleností. Kliknutím na výsledek na něj posunete mapu; dvojklikem z něj uděláte cíl navigace."/>
         <text name="searchables_help_map_land_title" text="Pozemky a zakázky"/>
         <text name="searchables_help_map_land" text="na prodej označí každý pozemek, který můžete koupit, i s cenou a rozlohou: na prodej $&lt;100k ha&gt;5. zakázka označí pole se zakázkou, kterou můžete přijmout nebo na které už pracujete: zakázka sklizeň, zakázka huber."/>
         <text name="searchables_help_map_filters_title" text="Filtry na mapě"/>

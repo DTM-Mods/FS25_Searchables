@@ -1,8 +1,8 @@
 -- WheresMyStuffMapSearch
 -- Search box at the top of the in-game map: click it (or press Ctrl+F) and type what you are looking for. A moment
--- after you stop typing every match gets a big arrow that shrinks down onto it; Enter also centers the map on the
--- nearest. Esc or an empty box clears the markers. Hooks the game's IngameMapElement, so it also shows on other full
--- screen maps.
+-- after you stop typing every match gets a marker and the nearest 40 a big arrow that shrinks down onto it; Enter also
+-- centers the map on the nearest. Esc or an empty box clears the markers. Hooks the game's IngameMapElement, so it
+-- also shows on other full screen maps.
 
 WheresMyStuffMapSearch = {}
 
@@ -15,6 +15,7 @@ WheresMyStuffMapSearch.SHRINK_DURATION = 900
 WheresMyStuffMapSearch.STAGGER = 40
 WheresMyStuffMapSearch.MAX_STAGGERED = 10
 WheresMyStuffMapSearch.BOB_HEIGHT = 4
+-- The period of the bob's sine wave; the arrow only goes up (math.abs), so it bobs twice per period, every 600 ms
 WheresMyStuffMapSearch.BOB_PERIOD = 1200
 -- Gap between the arrow tip and the target, so the tip sits on top of the marker dot
 WheresMyStuffMapSearch.TIP_GAP = 8
@@ -48,18 +49,18 @@ WheresMyStuffMapSearch.boxes = {}
 -- ---------------------------------------------------------------------------------------------
 
 -- Runs the search typed so far. Returns the number of matches, or nil when the box is empty or there is no farm.
+-- Both clear the markers and the count, so a player who left their farm doesn't keep its old markers.
 function WheresMyStuffMapSearch.runSearch(box)
     local text = box.pendingText or box:getText()
     box.pendingText = nil
 
-    if #WheresMyStuff.getSearchWords(text) == 0 then
+    local farmId = nil
+    if #WheresMyStuff.getSearchWords(text) > 0 then
+        farmId = WheresMyStuff.resolveFarmId()
+    end
+    if farmId == nil then
         WheresMyStuff.removeHotspots()
         box:setCount(nil)
-        return nil
-    end
-
-    local farmId = WheresMyStuff.resolveFarmId()
-    if farmId == nil then
         return nil
     end
 

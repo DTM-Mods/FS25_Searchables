@@ -90,13 +90,13 @@
         <text name="searchables_help_construction_title" text="Suche im Baumenü"/>
         <text name="searchables_help_construction" text="Das Suchfeld steht neben der Gebäudeliste. Die Eingabe filtert alle Kategorien und Reiter auf einmal: silo, haus, gewächshaus. Preisfilter und bezahlbar funktionieren auch hier. Gebäude passen auch über Beschreibung und Produkte: erbsen findet jede Produktion, die Erbsen nutzt oder herstellt."/>
         <text name="searchables_help_map_title" text="Suche auf der Karte"/>
-        <text name="searchables_help_map_intro" text="Karte öffnen und oben ins Suchfeld tippen. Jeder Treffer bekommt einen Pfeil, der auf ihn zuläuft. Enter zentriert die Karte auf den nächsten Treffer."/>
+        <text name="searchables_help_map_intro" text="Karte öffnen und oben ins Suchfeld tippen. Die 40 nächsten Treffer bekommen je einen Pfeil, der auf sie zuläuft. Enter zentriert die Karte auf den nächsten Treffer."/>
         <text name="searchables_help_map_find_title" text="Was sich finden lässt"/>
         <text name="searchables_help_map_find" text="Eigene Fahrzeuge (auch über das Kennzeichen), Ballen, Paletten, Big Bags, Gebäude, Felder und Grundstücke. Beispiele: traktor, wolle, rundballen, silo, eigen."/>
         <text name="searchables_help_map_numbers_title" text="Nummern und Landwirte"/>
         <text name="searchables_help_map_numbers" text="Eine Zahl wie 178 findet Feld oder Grundstück 178. Der Name eines NPC-Landwirts findet das Land, das ihm noch gehört."/>
         <text name="searchables_help_map_list_title" text="Trefferliste"/>
-        <text name="searchables_help_map_list" text="Die nächsten Treffer stehen mit Entfernung unter dem Suchfeld. Ein Klick verschiebt die Karte dorthin, ein zweiter Klick setzt ihn als Navigationsziel."/>
+        <text name="searchables_help_map_list" text="Die nächsten Treffer stehen mit Entfernung unter dem Suchfeld. Ein Klick verschiebt die Karte dorthin, ein Doppelklick setzt ihn als Navigationsziel."/>
         <text name="searchables_help_map_land_title" text="Land und Aufträge"/>
         <text name="searchables_help_map_land" text="zu verkaufen markiert jedes Grundstück, das sich kaufen lässt, mit Preis und Größe: zu verkaufen $&lt;100k ha&gt;5. auftrag markiert Felder mit einem annehmbaren oder laufenden Auftrag: auftrag ernte, auftrag huber."/>
         <text name="searchables_help_map_filters_title" text="Filter auf der Karte"/>

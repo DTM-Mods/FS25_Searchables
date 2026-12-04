@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="建設メニューの検索"/>
         <text name="searchables_help_construction" text="検索ボックスは建物リストの横にあります。入力すると、すべてのカテゴリーとタブがまとめて絞り込まれます。例: サイロ、家、温室。価格フィルターや「購入可能」もここで使えます。建物は説明文や生産物にも一致します。「エンドウ豆」と入力すると、エンドウ豆を使う、または作るすべての工場が見つかります。"/>
         <text name="searchables_help_map_title" text="マップ検索"/>
-        <text name="searchables_help_map_intro" text="マップを開き、上部のボックスに入力します。一致したものにはそれぞれ矢印が表示され、縮みながらその位置を指し示します。Enter を押すと、いちばん近いものがマップの中央に来ます。"/>
+        <text name="searchables_help_map_intro" text="マップを開き、上部のボックスに入力します。近い順に40件まで矢印が表示され、縮みながらその位置を指し示します。Enter を押すと、いちばん近いものがマップの中央に来ます。"/>
         <text name="searchables_help_map_find_title" text="見つけられるもの"/>
         <text name="searchables_help_map_find" text="自分の車両(ナンバープレートでも可)、ベール、パレット、ビッグバッグ、建物、畑、土地。例: トラクター、羊毛、ベール、サイロ、所有。"/>
         <text name="searchables_help_map_numbers_title" text="番号と農家"/>
         <text name="searchables_help_map_numbers" text="178 のような番号を入力すると、畑または土地 178 が見つかります。NPC農家の名前を入力すると、その農家がまだ所有している土地が見つかります。"/>
         <text name="searchables_help_map_list_title" text="結果リスト"/>
-        <text name="searchables_help_map_list" text="いちばん近い一致が、距離付きで検索ボックスの下に表示されます。クリックするとマップがそこへ移動し、もう一度クリックするとナビゲーションの目的地になります。"/>
+        <text name="searchables_help_map_list" text="いちばん近い一致が、距離付きで検索ボックスの下に表示されます。クリックするとマップがそこへ移動し、ダブルクリックするとナビゲーションの目的地になります。"/>
         <text name="searchables_help_map_land_title" text="土地と契約"/>
         <text name="searchables_help_map_land" text="「販売中」で、購入できるすべての土地が価格と面積付きで表示されます。例: 販売中 $&lt;100k ha&gt;5。「契約」で、受注できる契約や進行中の契約がある畑が表示されます。例: 契約 収穫、契約 huber。"/>
         <text name="searchables_help_map_filters_title" text="マップでのフィルター"/>

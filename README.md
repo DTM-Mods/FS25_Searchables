@@ -81,7 +81,7 @@ Type these in the shop search box, alone or together with words. Every filter wo
 ### 🗺️ Map: Where's My Stuff
 - Type in the box at the top of the map, or press **Ctrl+F**, to find **vehicles, bales, pallets, big bags, buildings, fields and properties**.
 - **Find vehicles by license plate.** `AB-123`, `ab 123` and `ab123` all find the same truck.
-- Every match gets a **big arrow that shrinks down onto it**, so you can spot it at a glance. The nearest 40 get arrows; the rest get a marker dot (up to 500).
+- The nearest matches get a **big arrow that shrinks down onto them**, so you can spot them at a glance. The nearest 40 get arrows; the rest get a marker dot (up to 500).
 - Press **Enter** to center the map on the nearest match.
 - **Find fields and properties by number:** type `178` to find field or property 178. A number only matches whole numbers, so `178` won't find 1780.
 - **Find an NPC farmer's land:** type their name, e.g. `huber`, to mark every field and property they still own.
@@ -279,6 +279,25 @@ gui/                                 box layout and profiles
 </p>
 
 Older builds and their notes are in [PATCH_NOTES.md](PATCH_NOTES.md) and on the [releases page](https://github.com/DTM-Mods/FS25_Searchables/releases).
+
+### 1.8.2.10
+
+- Fixed: the map help said to click a result again to make it your navigation target; it takes a double-click (within 0.4 s). The help now says so, in every language.
+- Fixed: a player without a farm (a spectator, or after leaving a farm) no longer keeps the old markers and count when searching on the map; the box clears them.
+- The description and the map help now say that only the nearest 40 matches get an arrow; the rest get a marker dot (up to 500).
+
+### 1.8.2.9
+
+- Fixed: `sell <goods>` and `stored <goods>` on the map now leave out matches with a `-word`, as everywhere else (`sell wheat -mill`, `stored wheat -grain`). `sell` also takes price filters, compared with the price per 1000 l (`sell wheat $>400`); other filters find no selling point. The best price is still marked against every buyer.
+- Fixed: `wmsGoto` with something the farm doesn't have (e.g. `wmsGoto milk`) or a bad farm id now answers with the error. Before, it set the nearest marker of an earlier search as the target and answered "Target set".
+
+### 1.8.2.8
+
+- Fix: model names such as T7, 6M or L 538 are found by name. The short units t, l and m only act as weight, capacity and width filters with a comparison or a range (`t>7`, `l<700`, `6-9m`); `12m`, `10t` and `30000l` on their own are now search words (use `width=12`, `t=10`, `l=30000`).
+- Fix: typing a number on the map finds the field, property, model or license plate with that number, and no longer things that merely show it in their label (fuel %, liters, price, hectares, animal count, contract reward).
+- Numbers can be typed with a decimal comma: `width>4,5` means 4.5 and `$<1,5k` means 1,500. A comma before exactly three digits is still a thousands separator (`$144,500`).
+- Fix: a search box that opens with a search already in it (the map box showing your last search) shows only the X, not the pen underneath it.
+- Offline tests (`tests/test_offline.py`, 33 tests), run by every build.
 
 ### 1.8.2.7
 

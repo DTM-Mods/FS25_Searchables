@@ -90,13 +90,13 @@
         <text name="searchables_help_construction_title" text="Construction search"/>
         <text name="searchables_help_construction" text="The search box sits next to the list of buildings. Typing filters every category and tab at once: silo, house, greenhouse. Price filters and affordable work here too. Buildings also match their description and products: peas finds every factory that uses or makes peas."/>
         <text name="searchables_help_map_title" text="Map search"/>
-        <text name="searchables_help_map_intro" text="Open the map and type in the box at the top. Every match gets an arrow that shrinks down onto it. Enter centers the map on the nearest one."/>
+        <text name="searchables_help_map_intro" text="Open the map and type in the box at the top. The nearest 40 matches get an arrow that shrinks down onto them. Enter centers the map on the nearest one."/>
         <text name="searchables_help_map_find_title" text="What you can find"/>
         <text name="searchables_help_map_find" text="Your vehicles (also by license plate), bales, pallets, big bags, buildings, fields and properties. Examples: tractor, wool, round bale, silo, owned."/>
         <text name="searchables_help_map_numbers_title" text="Numbers and farmers"/>
         <text name="searchables_help_map_numbers" text="Type a number like 178 to find field or property 178. Type an NPC farmer's name to find the land they still own."/>
         <text name="searchables_help_map_list_title" text="Results list"/>
-        <text name="searchables_help_map_list" text="The nearest matches are listed under the search box with their distance. Click one to move the map there; click it again to make it your navigation target."/>
+        <text name="searchables_help_map_list" text="The nearest matches are listed under the search box with their distance. Click one to move the map there; double-click it to make it your navigation target."/>
         <text name="searchables_help_map_land_title" text="Land and contracts"/>
         <text name="searchables_help_map_land" text="for sale marks every property you can buy, with price and size: for sale $&lt;100k ha&gt;5. contract marks fields with a contract you can take or are working on: contract harvest, contract huber."/>
         <text name="searchables_help_map_filters_title" text="Filters on the map"/>

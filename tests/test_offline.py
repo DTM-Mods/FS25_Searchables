@@ -1913,6 +1913,16 @@ def test_map_search_box():
         box.input:setText("wool"); IngameMapElement.update(map, 16); box.input.onEnterPressedCallback()
         eq(#WheresMyStuff.hotspots, 0, "MAP-012 no farm, no search")
         g_currentMission.getFarmId = function() return 1 end
+        -- a player who leaves their farm doesn't keep its markers and count
+        box.input:setText("wool "); IngameMapElement.update(map, 16); box.input.onEnterPressedCallback()
+        eq(#WheresMyStuff.hotspots, 2, "MAP-012 the farm's markers"); eq(box.countText:getText(), "2 found", "MAP-012 and its count")
+        g_currentMission.getFarmId = function() return FarmManager.SPECTATOR_FARM_ID end
+        box.input:setText("wool pallet"); IngameMapElement.update(map, 16); box.input.onEnterPressedCallback()
+        eq(#WheresMyStuff.hotspots, 0, "MAP-012 no farm: the old markers are removed")
+        eq(box.countText:getText(), "", "MAP-012 no farm: and the count")
+        eq(WheresMyStuff.searchQuery, nil, "MAP-012 no farm: no search is marked")
+        g_currentMission.getFarmId = function() return 1 end
+        box.input:setText(""); IngameMapElement.update(map, 16); box.input.onEnterPressedCallback()
 
         -- the map closed: its box hides with it
         g_time = g_time + 1000
@@ -3207,6 +3217,25 @@ def test_package_help_and_numbers():
     check(env.lua.eval("WheresMyStuffMapSearch.LIST_ROWS"), 8, "MOD-030 MAP-030 8 listed in the code")
     check("the nearest 8 matches are listed" in readme, True, "MOD-030 8 in the README")
     check("price per 1000 l" in readme and "price per 1000 l" in help_texts, True, "MOD-030 FIND-050 per 1000 l in the README and the help")
+
+    # MAP-020/MAP-031 as the docs say it: the nearest 40 get an arrow (not every match), a double-click sets the target
+    forty = re.compile(r"(?<!\d)40(?!\d)")
+    modhub = read("modhub/README.md")
+    for doc, name in ((readme, "README"), (modhub, "modhub/README.md")):
+        check(re.findall(r"(?i)every match gets an? (?:\**big )?arrow", doc), [], "MOD-031 no 'every match gets an arrow' in the " + name)
+    check(len(re.findall(r"nearest 40 matches get an arrow", modhub)), 1, "MOD-031 the nearest 40 in the modhub form text")
+    for desc in MODDESC.find("description"):
+        check(bool(forty.search(desc.text.split("Changelog")[0])), True, "MOD-031 MAP-020 the nearest 40 in the <%s> description" % desc.tag)
+    languages = [e.tag for e in MODDESC.find("description")]
+    for lang in languages:
+        path = os.path.join(ROOT, "translations", "translation_%s.xml" % lang)
+        texts = {e.get("name"): e.get("text") for e in ET.parse(path).getroot().iter("text")}
+        check(bool(forty.search(texts["searchables_help_map_intro"])), True, "MOD-031 MAP-020 the nearest 40 in the %s map help" % lang)
+    check(env.lua.eval("WheresMyStuffMapSearch.DOUBLE_CLICK_TIME"), 400, "MOD-031 MAP-031 a double-click in the code")
+    check("double-click it to make it your navigation target" in TEXTS["searchables_help_map_list"], True,
+          "MOD-031 MAP-031 the help says double-click")
+    check("again" in TEXTS["searchables_help_map_list"], False, "MOD-031 MAP-031 not 'click it again'")
+    check("double-click to make it your navigation target" in readme, True, "MOD-031 MAP-031 the README says double-click")
 
 @test
 def test_more_details():

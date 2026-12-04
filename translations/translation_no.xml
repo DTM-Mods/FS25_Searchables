@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Søk i byggemenyen"/>
         <text name="searchables_help_construction" text="Søkefeltet står ved siden av listen over bygninger. Det du skriver, filtrerer alle kategorier og faner samtidig: silo, hus, drivhus. Prisfiltre og rimelig virker her også. Bygninger treffes også på beskrivelse og produkter: erter finner alle fabrikker som bruker eller lager erter."/>
         <text name="searchables_help_map_title" text="Søk på kartet"/>
-        <text name="searchables_help_map_intro" text="Åpne kartet og skriv i feltet øverst. Hvert treff får en pil som krymper ned over det. Enter sentrerer kartet på det nærmeste."/>
+        <text name="searchables_help_map_intro" text="Åpne kartet og skriv i feltet øverst. De 40 nærmeste treffene får en pil som krymper ned over dem. Enter sentrerer kartet på det nærmeste."/>
         <text name="searchables_help_map_find_title" text="Hva du kan finne"/>
         <text name="searchables_help_map_find" text="Kjøretøyene dine (også på skiltnummer), baller, paller, big bags, bygninger, jorder og eiendommer. Eksempler: traktor, ull, rundball, silo, eget."/>
         <text name="searchables_help_map_numbers_title" text="Nummer og bønder"/>
         <text name="searchables_help_map_numbers" text="Skriv et nummer som 178 for å finne jorde eller eiendom 178. Skriv navnet på en NPC-bonde for å finne jorda bonden fortsatt eier."/>
         <text name="searchables_help_map_list_title" text="Resultatliste"/>
-        <text name="searchables_help_map_list" text="De nærmeste treffene vises under søkefeltet med avstand. Klikk på et for å flytte kartet dit; klikk på det igjen for å gjøre det til navigasjonsmålet ditt."/>
+        <text name="searchables_help_map_list" text="De nærmeste treffene vises under søkefeltet med avstand. Klikk på et for å flytte kartet dit; dobbeltklikk på det for å gjøre det til navigasjonsmålet ditt."/>
         <text name="searchables_help_map_land_title" text="Eiendom og kontrakter"/>
         <text name="searchables_help_map_land" text="til salgs markerer alle eiendommer du kan kjøpe, med pris og størrelse: til salgs $&lt;100k ha&gt;5. kontrakt markerer jorder med en kontrakt du kan ta eller jobber med: kontrakt høsting, kontrakt huber."/>
         <text name="searchables_help_map_filters_title" text="Filtre på kartet"/>

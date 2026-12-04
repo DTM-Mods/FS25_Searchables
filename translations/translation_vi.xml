@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Tìm kiếm xây dựng"/>
         <text name="searchables_help_construction" text="Ô tìm kiếm nằm cạnh danh sách công trình. Những gì bạn gõ sẽ lọc mọi danh mục và thẻ cùng lúc: silo, nhà, nhà kính. Bộ lọc giá và affordable cũng dùng được ở đây. Công trình còn khớp theo mô tả và sản phẩm: đậu Hà Lan tìm ra mọi nhà máy dùng hoặc làm ra đậu Hà Lan."/>
         <text name="searchables_help_map_title" text="Tìm kiếm trên bản đồ"/>
-        <text name="searchables_help_map_intro" text="Mở bản đồ và gõ vào ô ở phía trên. Mỗi kết quả có một mũi tên thu nhỏ dần xuống đúng vị trí. Enter đưa bản đồ về kết quả gần nhất."/>
+        <text name="searchables_help_map_intro" text="Mở bản đồ và gõ vào ô ở phía trên. 40 kết quả gần nhất có một mũi tên thu nhỏ dần xuống đúng vị trí. Enter đưa bản đồ về kết quả gần nhất."/>
         <text name="searchables_help_map_find_title" text="Bạn có thể tìm gì"/>
         <text name="searchables_help_map_find" text="Phương tiện của bạn (cả theo biển số), kiện, pallet, bao lớn, công trình, cánh đồng và đất. Ví dụ: máy kéo, len, kiện tròn, silo, sở hữu."/>
         <text name="searchables_help_map_numbers_title" text="Số và nông dân"/>
         <text name="searchables_help_map_numbers" text="Gõ một số như 178 để tìm cánh đồng hoặc mảnh đất 178. Gõ tên một nông dân NPC để tìm đất họ vẫn còn sở hữu."/>
         <text name="searchables_help_map_list_title" text="Danh sách kết quả"/>
-        <text name="searchables_help_map_list" text="Các kết quả gần nhất được liệt kê dưới ô tìm kiếm kèm khoảng cách. Nhấp vào một kết quả để di chuyển bản đồ tới đó; nhấp lần nữa để đặt nó làm điểm đến dẫn đường."/>
+        <text name="searchables_help_map_list" text="Các kết quả gần nhất được liệt kê dưới ô tìm kiếm kèm khoảng cách. Nhấp vào một kết quả để di chuyển bản đồ tới đó; nhấp đúp để đặt nó làm điểm đến dẫn đường."/>
         <text name="searchables_help_map_land_title" text="Đất và hợp đồng"/>
         <text name="searchables_help_map_land" text="đang bán đánh dấu mọi mảnh đất bạn có thể mua, kèm giá và diện tích: đang bán $&lt;100k ha&gt;5. hợpđồng đánh dấu các cánh đồng có hợp đồng bạn có thể nhận hoặc đang làm: hợpđồng thu hoạch, hợpđồng huber."/>
         <text name="searchables_help_map_filters_title" text="Bộ lọc trên bản đồ"/>

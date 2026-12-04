@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Búsqueda en construcción"/>
         <text name="searchables_help_construction" text="La casilla de búsqueda está junto a la lista de edificios. Al escribir se filtran todas las categorías y pestañas a la vez: silo, casa, invernadero. Los filtros de precio y asequible también funcionan aquí. Los edificios también coinciden por su descripción y sus productos: guisantes encuentra todas las fábricas que usan o producen guisantes."/>
         <text name="searchables_help_map_title" text="Búsqueda en el mapa"/>
-        <text name="searchables_help_map_intro" text="Abre el mapa y escribe en la casilla de arriba. Cada coincidencia recibe una flecha que se encoge hasta señalarla. Enter centra el mapa en la más cercana."/>
+        <text name="searchables_help_map_intro" text="Abre el mapa y escribe en la casilla de arriba. Las 40 coincidencias más cercanas reciben una flecha que se encoge hasta señalarlas. Enter centra el mapa en la más cercana."/>
         <text name="searchables_help_map_find_title" text="Qué puedes encontrar"/>
         <text name="searchables_help_map_find" text="Tus vehículos (también por matrícula), pacas, palés, big bags, edificios, campos y terrenos. Ejemplos: tractor, lana, paca redonda, silo, propio."/>
         <text name="searchables_help_map_numbers_title" text="Números y granjeros"/>
         <text name="searchables_help_map_numbers" text="Escribe un número como 178 para encontrar el campo o terreno 178. Escribe el nombre de un granjero NPC para encontrar las tierras que todavía son suyas."/>
         <text name="searchables_help_map_list_title" text="Lista de resultados"/>
-        <text name="searchables_help_map_list" text="Las coincidencias más cercanas aparecen bajo la casilla de búsqueda con su distancia. Haz clic en una para mover el mapa hasta allí; vuelve a hacer clic para convertirla en tu destino de navegación."/>
+        <text name="searchables_help_map_list" text="Las coincidencias más cercanas aparecen bajo la casilla de búsqueda con su distancia. Haz clic en una para mover el mapa hasta allí; haz doble clic para convertirla en tu destino de navegación."/>
         <text name="searchables_help_map_land_title" text="Terrenos y contratos"/>
         <text name="searchables_help_map_land" text="en venta marca todos los terrenos que puedes comprar, con precio y tamaño: en venta $&lt;100k ha&gt;5. contrato marca los campos con un contrato que puedes aceptar o en el que ya estás trabajando: contrato cosecha, contrato huber."/>
         <text name="searchables_help_map_filters_title" text="Filtros en el mapa"/>

@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="建造搜索"/>
         <text name="searchables_help_construction" text="搜索框位于建筑列表旁边。输入后会同时筛选所有类别和标签页，例如：筒仓、房屋、温室。价格筛选和“买得起”在这里同样可用。建筑的描述和产品也会被搜索：输入“豌豆”可找到所有使用或生产豌豆的工厂。"/>
         <text name="searchables_help_map_title" text="地图搜索"/>
-        <text name="searchables_help_map_intro" text="打开地图，在顶部的搜索框中输入。每个匹配项都会出现一个箭头，逐渐缩小并指向它。按 Enter 会将地图中心移到最近的匹配项。"/>
+        <text name="searchables_help_map_intro" text="打开地图，在顶部的搜索框中输入。最近的 40 个匹配项都会出现一个箭头，逐渐缩小并指向它。按 Enter 会将地图中心移到最近的匹配项。"/>
         <text name="searchables_help_map_find_title" text="可以找到什么"/>
         <text name="searchables_help_map_find" text="你的车辆（也可按车牌搜索）、草捆、托盘、吨袋、建筑、田地和土地。例如：拖拉机、羊毛、草捆、筒仓、自有。"/>
         <text name="searchables_help_map_numbers_title" text="编号与农民"/>
         <text name="searchables_help_map_numbers" text="输入数字（例如 178）可找到 178 号田地或土地。输入 NPC 农民的名字可找到他们仍拥有的土地。"/>
         <text name="searchables_help_map_list_title" text="结果列表"/>
-        <text name="searchables_help_map_list" text="最近的匹配项会连同距离列在搜索框下方。点击一项会将地图移到那里；再点击一次则将其设为导航目标。"/>
+        <text name="searchables_help_map_list" text="最近的匹配项会连同距离列在搜索框下方。点击一项会将地图移到那里；双击则将其设为导航目标。"/>
         <text name="searchables_help_map_land_title" text="土地与合同"/>
         <text name="searchables_help_map_land" text="“出售中”会标出所有可购买的土地，并显示价格和面积，例如：出售中 $&lt;100k ha&gt;5。“合同”会标出有可接受或进行中合同的田地，例如：合同 收获、合同 huber。"/>
         <text name="searchables_help_map_filters_title" text="地图上的筛选"/>

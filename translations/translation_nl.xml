@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Zoeken in het bouwmenu"/>
         <text name="searchables_help_construction" text="Het zoekveld staat naast de lijst met gebouwen. Wat je typt, filtert alle categorieën en tabbladen tegelijk: silo, huis, kas. Prijsfilters en betaalbaar werken hier ook. Gebouwen worden ook gevonden op hun beschrijving en producten: erwten vindt elke fabriek die erwten gebruikt of maakt."/>
         <text name="searchables_help_map_title" text="Zoeken op de kaart"/>
-        <text name="searchables_help_map_intro" text="Open de kaart en typ in het veld bovenaan. Elke treffer krijgt een pijl die krimpend op de treffer uitkomt. Enter centreert de kaart op de dichtstbijzijnde."/>
+        <text name="searchables_help_map_intro" text="Open de kaart en typ in het veld bovenaan. De 40 dichtstbijzijnde treffers krijgen een pijl die krimpend op de treffer uitkomt. Enter centreert de kaart op de dichtstbijzijnde."/>
         <text name="searchables_help_map_find_title" text="Wat je kunt vinden"/>
         <text name="searchables_help_map_find" text="Je voertuigen (ook op kenteken), balen, pallets, big bags, gebouwen, velden en percelen. Voorbeelden: tractor, wol, ronde baal, silo, eigen."/>
         <text name="searchables_help_map_numbers_title" text="Nummers en boeren"/>
         <text name="searchables_help_map_numbers" text="Typ een nummer zoals 178 om veld of perceel 178 te vinden. Typ de naam van een NPC-boer om het land te vinden dat die boer nog bezit."/>
         <text name="searchables_help_map_list_title" text="Resultatenlijst"/>
-        <text name="searchables_help_map_list" text="De dichtstbijzijnde treffers staan onder het zoekveld, met hun afstand. Klik op een treffer om de kaart erheen te verplaatsen; klik nog een keer om er je navigatiedoel van te maken."/>
+        <text name="searchables_help_map_list" text="De dichtstbijzijnde treffers staan onder het zoekveld, met hun afstand. Klik op een treffer om de kaart erheen te verplaatsen; dubbelklik om er je navigatiedoel van te maken."/>
         <text name="searchables_help_map_land_title" text="Land en opdrachten"/>
         <text name="searchables_help_map_land" text="te koop markeert elk perceel dat je kunt kopen, met prijs en grootte: te koop $&lt;100k ha&gt;5. opdracht markeert velden met een opdracht die je kunt aannemen of waar je mee bezig bent: opdracht oogsten, opdracht huber."/>
         <text name="searchables_help_map_filters_title" text="Filters op de kaart"/>

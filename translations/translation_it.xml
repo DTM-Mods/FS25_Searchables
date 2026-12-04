@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Ricerca nel menu costruzione"/>
         <text name="searchables_help_construction" text="La casella di ricerca si trova accanto all'elenco degli edifici. Scrivendo filtri tutte le categorie e le schede insieme: silo, casa, serra. Anche i filtri di prezzo e accessibile funzionano qui. Gli edifici corrispondono anche per descrizione e prodotti: piselli trova tutte le fabbriche che usano o producono piselli."/>
         <text name="searchables_help_map_title" text="Ricerca sulla mappa"/>
-        <text name="searchables_help_map_intro" text="Apri la mappa e scrivi nella casella in alto. Ogni risultato riceve una freccia che si restringe fino a indicarlo. Enter centra la mappa sul più vicino."/>
+        <text name="searchables_help_map_intro" text="Apri la mappa e scrivi nella casella in alto. I 40 risultati più vicini ricevono una freccia che si restringe fino a indicarli. Enter centra la mappa sul più vicino."/>
         <text name="searchables_help_map_find_title" text="Cosa puoi trovare"/>
         <text name="searchables_help_map_find" text="I tuoi veicoli (anche per targa), balle, pallet, big bag, edifici, campi e terreni. Esempi: trattore, lana, balla rotonda, silo, proprietà."/>
         <text name="searchables_help_map_numbers_title" text="Numeri e agricoltori"/>
         <text name="searchables_help_map_numbers" text="Scrivi un numero come 178 per trovare il campo o il terreno 178. Scrivi il nome di un agricoltore NPC per trovare i terreni che possiede ancora."/>
         <text name="searchables_help_map_list_title" text="Elenco dei risultati"/>
-        <text name="searchables_help_map_list" text="I risultati più vicini sono elencati sotto la casella di ricerca con la loro distanza. Cliccane uno per spostare lì la mappa; cliccalo di nuovo per impostarlo come destinazione di navigazione."/>
+        <text name="searchables_help_map_list" text="I risultati più vicini sono elencati sotto la casella di ricerca con la loro distanza. Cliccane uno per spostare lì la mappa; fai doppio clic per impostarlo come destinazione di navigazione."/>
         <text name="searchables_help_map_land_title" text="Terreni e contratti"/>
         <text name="searchables_help_map_land" text="in vendita segna ogni terreno che puoi acquistare, con prezzo e dimensione: in vendita $&lt;100k ha&gt;5. contratto segna i campi con un contratto che puoi accettare o su cui stai già lavorando: contratto raccolta, contratto huber."/>
         <text name="searchables_help_map_filters_title" text="Filtri sulla mappa"/>

@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Wyszukiwanie w menu budowy"/>
         <text name="searchables_help_construction" text="Pole wyszukiwania znajduje się obok listy budynków. Wpisywany tekst filtruje od razu wszystkie kategorie i karty: silos, dom, szklarnia. Filtry ceny i przystępne też tu działają. Budynki są wyszukiwane także po opisie i produktach: groch znajduje każdą fabrykę, która zużywa lub wytwarza groch."/>
         <text name="searchables_help_map_title" text="Wyszukiwanie na mapie"/>
-        <text name="searchables_help_map_intro" text="Otwórz mapę i pisz w polu u góry. Każdy wynik dostaje strzałkę, która kurczy się, opadając na niego. Enter wyśrodkowuje mapę na najbliższym."/>
+        <text name="searchables_help_map_intro" text="Otwórz mapę i pisz w polu u góry. 40 najbliższych wyników dostaje strzałkę, która kurczy się, opadając na nie. Enter wyśrodkowuje mapę na najbliższym."/>
         <text name="searchables_help_map_find_title" text="Co można znaleźć"/>
         <text name="searchables_help_map_find" text="Twoje pojazdy (także po tablicy rejestracyjnej), bele, palety, big bagi, budynki, pola i działki. Przykłady: ciągnik, wełna, bela, silos, własne."/>
         <text name="searchables_help_map_numbers_title" text="Numery i rolnicy"/>
         <text name="searchables_help_map_numbers" text="Wpisz numer, np. 178, aby znaleźć pole lub działkę 178. Wpisz imię rolnika NPC, aby znaleźć ziemię, która wciąż do niego należy."/>
         <text name="searchables_help_map_list_title" text="Lista wyników"/>
-        <text name="searchables_help_map_list" text="Najbliższe wyniki są wymienione pod polem wyszukiwania wraz z odległością. Kliknij wynik, aby przesunąć tam mapę; kliknij go ponownie, aby ustawić go jako cel nawigacji."/>
+        <text name="searchables_help_map_list" text="Najbliższe wyniki są wymienione pod polem wyszukiwania wraz z odległością. Kliknij wynik, aby przesunąć tam mapę; kliknij go dwukrotnie, aby ustawić go jako cel nawigacji."/>
         <text name="searchables_help_map_land_title" text="Ziemia i zlecenia"/>
         <text name="searchables_help_map_land" text="na sprzedaż zaznacza każdą działkę, którą możesz kupić, z ceną i powierzchnią: na sprzedaż $&lt;100k ha&gt;5. zlecenie zaznacza pola ze zleceniem, które możesz przyjąć lub które już wykonujesz: zlecenie zbiór, zlecenie huber."/>
         <text name="searchables_help_map_filters_title" text="Filtry na mapie"/>

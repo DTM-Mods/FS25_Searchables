@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Recherche en construction"/>
         <text name="searchables_help_construction" text="Le champ de recherche se trouve à côté de la liste des bâtiments. La saisie filtre toutes les catégories et tous les onglets à la fois : silo, maison, serre. Les filtres de prix et abordable fonctionnent aussi ici. Les bâtiments correspondent aussi à leur description et à leurs produits : pois trouve chaque usine qui utilise ou produit des pois."/>
         <text name="searchables_help_map_title" text="Recherche sur la carte"/>
-        <text name="searchables_help_map_intro" text="Ouvrez la carte et tapez dans le champ en haut. Chaque résultat reçoit une flèche qui se resserre sur lui. Entrée centre la carte sur le plus proche."/>
+        <text name="searchables_help_map_intro" text="Ouvrez la carte et tapez dans le champ en haut. Les 40 résultats les plus proches reçoivent une flèche qui se resserre sur eux. Entrée centre la carte sur le plus proche."/>
         <text name="searchables_help_map_find_title" text="Ce que vous pouvez trouver"/>
         <text name="searchables_help_map_find" text="Vos véhicules (aussi par la plaque d'immatriculation), balles, palettes, big bags, bâtiments, champs et parcelles. Exemples : tracteur, laine, balle ronde, silo, possédé."/>
         <text name="searchables_help_map_numbers_title" text="Numéros et agriculteurs"/>
         <text name="searchables_help_map_numbers" text="Un nombre comme 178 trouve le champ ou la parcelle 178. Le nom d'un agriculteur PNJ trouve les terres qu'il possède encore."/>
         <text name="searchables_help_map_list_title" text="Liste des résultats"/>
-        <text name="searchables_help_map_list" text="Les résultats les plus proches sont listés sous le champ de recherche avec leur distance. Cliquez sur l'un d'eux pour y déplacer la carte ; cliquez à nouveau pour en faire votre destination."/>
+        <text name="searchables_help_map_list" text="Les résultats les plus proches sont listés sous le champ de recherche avec leur distance. Cliquez sur l'un d'eux pour y déplacer la carte ; double-cliquez pour en faire votre destination."/>
         <text name="searchables_help_map_land_title" text="Terres et contrats"/>
         <text name="searchables_help_map_land" text="à vendre marque chaque parcelle que vous pouvez acheter, avec son prix et sa taille : à vendre $&lt;100k ha&gt;5. contrat marque les champs avec un contrat disponible ou en cours : contrat récolte, contrat huber."/>
         <text name="searchables_help_map_filters_title" text="Filtres sur la carte"/>

@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="İnşaat araması"/>
         <text name="searchables_help_construction" text="Arama kutusu bina listesinin yanında yer alır. Yazdıklarınız tüm kategorileri ve sekmeleri aynı anda filtreler: silo, ev, sera. Fiyat filtreleri ve uygun burada da çalışır. Binalar açıklamaları ve ürünleriyle de eşleşir: bezelye, bezelye kullanan ya da üreten her fabrikayı bulur."/>
         <text name="searchables_help_map_title" text="Harita araması"/>
-        <text name="searchables_help_map_intro" text="Haritayı açın ve üstteki kutuya yazın. Her eşleşmenin üzerine küçülerek inen bir ok çıkar. Enter haritayı en yakın eşleşmeye ortalar."/>
+        <text name="searchables_help_map_intro" text="Haritayı açın ve üstteki kutuya yazın. En yakın 40 eşleşmenin üzerine küçülerek inen bir ok çıkar. Enter haritayı en yakın eşleşmeye ortalar."/>
         <text name="searchables_help_map_find_title" text="Neler bulunabilir"/>
         <text name="searchables_help_map_find" text="Araçlarınız (plakaya göre de), balyalar, paletler, big bag'ler, binalar, tarlalar ve araziler. Örnekler: traktör, yün, yuvarlak balya, silo, sahip."/>
         <text name="searchables_help_map_numbers_title" text="Sayılar ve çiftçiler"/>
         <text name="searchables_help_map_numbers" text="178 numaralı tarlayı ya da araziyi bulmak için 178 gibi bir sayı yazın. Bir NPC çiftçinin hâlâ sahip olduğu araziyi bulmak için adını yazın."/>
         <text name="searchables_help_map_list_title" text="Sonuç listesi"/>
-        <text name="searchables_help_map_list" text="En yakın eşleşmeler, mesafeleriyle birlikte arama kutusunun altında listelenir. Haritayı oraya kaydırmak için birine tıklayın; navigasyon hedefiniz yapmak için tekrar tıklayın."/>
+        <text name="searchables_help_map_list" text="En yakın eşleşmeler, mesafeleriyle birlikte arama kutusunun altında listelenir. Haritayı oraya kaydırmak için birine tıklayın; navigasyon hedefiniz yapmak için çift tıklayın."/>
         <text name="searchables_help_map_land_title" text="Arazi ve sözleşmeler"/>
         <text name="searchables_help_map_land" text="satılık, satın alabileceğiniz her araziyi fiyatı ve büyüklüğüyle işaretler: satılık $&lt;100k ha&gt;5. sözleşme, alabileceğiniz ya da üzerinde çalıştığınız bir sözleşmesi olan tarlaları işaretler: sözleşme hasat, sözleşme huber."/>
         <text name="searchables_help_map_filters_title" text="Haritada filtreler"/>

@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Pencarian konstruksi"/>
         <text name="searchables_help_construction" text="Kotak pencarian ada di samping daftar bangunan. Ketikan Anda menyaring semua kategori dan tab sekaligus: silo, rumah, rumah kaca. Filter harga dan terjangkau juga berfungsi di sini. Bangunan juga cocok berdasarkan deskripsi dan produknya: kacang polong menemukan setiap pabrik yang memakai atau membuat kacang polong."/>
         <text name="searchables_help_map_title" text="Pencarian peta"/>
-        <text name="searchables_help_map_intro" text="Buka peta lalu ketik di kotak bagian atas. Setiap hasil mendapat panah yang mengecil turun ke arahnya. Enter memusatkan peta ke hasil terdekat."/>
+        <text name="searchables_help_map_intro" text="Buka peta lalu ketik di kotak bagian atas. 40 hasil terdekat mendapat panah yang mengecil turun ke arahnya. Enter memusatkan peta ke hasil terdekat."/>
         <text name="searchables_help_map_find_title" text="Apa yang bisa ditemukan"/>
         <text name="searchables_help_map_find" text="Kendaraan Anda (juga lewat pelat nomor), bal, palet, big bag, bangunan, ladang, dan lahan. Contoh: traktor, wol, bal bulat, silo, milik sendiri."/>
         <text name="searchables_help_map_numbers_title" text="Angka dan petani"/>
         <text name="searchables_help_map_numbers" text="Ketik angka seperti 178 untuk menemukan ladang atau lahan 178. Ketik nama petani NPC untuk menemukan lahan yang masih mereka miliki."/>
         <text name="searchables_help_map_list_title" text="Daftar hasil"/>
-        <text name="searchables_help_map_list" text="Hasil terdekat tercantum di bawah kotak pencarian beserta jaraknya. Klik salah satu untuk memindahkan peta ke sana; klik lagi untuk menjadikannya tujuan navigasi."/>
+        <text name="searchables_help_map_list" text="Hasil terdekat tercantum di bawah kotak pencarian beserta jaraknya. Klik salah satu untuk memindahkan peta ke sana; klik dua kali untuk menjadikannya tujuan navigasi."/>
         <text name="searchables_help_map_land_title" text="Lahan dan kontrak"/>
         <text name="searchables_help_map_land" text="dijual menandai setiap lahan yang bisa Anda beli, beserta harga dan luasnya: dijual $&lt;100k ha&gt;5. kontrak menandai ladang dengan kontrak yang bisa Anda ambil atau sedang Anda kerjakan: kontrak panen, kontrak huber."/>
         <text name="searchables_help_map_filters_title" text="Filter di peta"/>

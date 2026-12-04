@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Căutare la construcții"/>
         <text name="searchables_help_construction" text="Caseta de căutare se află lângă lista de clădiri. Ce scrii filtrează toate categoriile și filele deodată: siloz, casă, seră. Filtrele de preț și accesibil funcționează și aici. Clădirile se potrivesc și după descriere și produse: mazăre găsește fiecare fabrică ce folosește sau produce mazăre."/>
         <text name="searchables_help_map_title" text="Căutare pe hartă"/>
-        <text name="searchables_help_map_intro" text="Deschide harta și scrie în caseta de sus. Fiecare rezultat primește o săgeată care coboară și se micșorează până pe el. Enter centrează harta pe cel mai apropiat."/>
+        <text name="searchables_help_map_intro" text="Deschide harta și scrie în caseta de sus. Cele mai apropiate 40 de rezultate primesc o săgeată care coboară și se micșorează până pe ele. Enter centrează harta pe cel mai apropiat."/>
         <text name="searchables_help_map_find_title" text="Ce poți găsi"/>
         <text name="searchables_help_map_find" text="Vehiculele tale (și după numărul de înmatriculare), baloți, paleți, big baguri, clădiri, câmpuri și terenuri. Exemple: tractor, lână, balot rotund, siloz, propriu."/>
         <text name="searchables_help_map_numbers_title" text="Numere și fermieri"/>
         <text name="searchables_help_map_numbers" text="Scrie un număr ca 178 ca să găsești câmpul sau terenul 178. Scrie numele unui fermier NPC ca să găsești terenurile pe care încă le deține."/>
         <text name="searchables_help_map_list_title" text="Lista de rezultate"/>
-        <text name="searchables_help_map_list" text="Cele mai apropiate rezultate apar sub caseta de căutare, cu distanța până la ele. Dă clic pe unul ca să muți harta acolo; dă clic din nou ca să-l faci ținta navigației."/>
+        <text name="searchables_help_map_list" text="Cele mai apropiate rezultate apar sub caseta de căutare, cu distanța până la ele. Dă clic pe unul ca să muți harta acolo; dă dublu clic ca să-l faci ținta navigației."/>
         <text name="searchables_help_map_land_title" text="Terenuri și contracte"/>
         <text name="searchables_help_map_land" text="de vânzare marchează fiecare teren pe care îl poți cumpăra, cu preț și suprafață: de vânzare $&lt;100k ha&gt;5. contract marchează câmpurile cu un contract pe care îl poți lua sau la care lucrezi: contract recoltare, contract huber."/>
         <text name="searchables_help_map_filters_title" text="Filtre pe hartă"/>

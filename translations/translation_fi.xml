@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Rakentamisen haku"/>
         <text name="searchables_help_construction" text="Hakukenttä on rakennuslistan vieressä. Kirjoittaminen suodattaa kaikki kategoriat ja välilehdet kerralla: siilo, talo, kasvihuone. Hintasuodattimet ja edullinen toimivat myös täällä. Rakennukset löytyvät myös kuvauksensa ja tuotteidensa perusteella: herneet löytää jokaisen tehtaan, joka käyttää tai valmistaa herneitä."/>
         <text name="searchables_help_map_title" text="Karttahaku"/>
-        <text name="searchables_help_map_intro" text="Avaa kartta ja kirjoita yläreunan kenttään. Jokainen osuma saa nuolen, joka kutistuu sen päälle. Enter keskittää kartan lähimpään osumaan."/>
+        <text name="searchables_help_map_intro" text="Avaa kartta ja kirjoita yläreunan kenttään. 40 lähintä osumaa saa nuolen, joka kutistuu niiden päälle. Enter keskittää kartan lähimpään osumaan."/>
         <text name="searchables_help_map_find_title" text="Mitä voit löytää"/>
         <text name="searchables_help_map_find" text="Ajoneuvosi (myös rekisterikilven perusteella), paalit, lavat, suursäkit, rakennukset, pellot ja maa-alueet. Esimerkkejä: traktori, villa, pyöröpaali, siilo, oma."/>
         <text name="searchables_help_map_numbers_title" text="Numerot ja viljelijät"/>
         <text name="searchables_help_map_numbers" text="Kirjoita numero, kuten 178, niin löydät pellon tai maa-alueen 178. Kirjoita NPC-viljelijän nimi, niin löydät maat, jotka hän vielä omistaa."/>
         <text name="searchables_help_map_list_title" text="Tulosluettelo"/>
-        <text name="searchables_help_map_list" text="Lähimmät osumat näkyvät hakukentän alla etäisyyksineen. Napsauta osumaa siirtääksesi kartan sinne; napsauta sitä uudelleen asettaaksesi sen navigointikohteeksi."/>
+        <text name="searchables_help_map_list" text="Lähimmät osumat näkyvät hakukentän alla etäisyyksineen. Napsauta osumaa siirtääksesi kartan sinne; kaksoisnapsauta sitä asettaaksesi sen navigointikohteeksi."/>
         <text name="searchables_help_map_land_title" text="Maa ja sopimukset"/>
         <text name="searchables_help_map_land" text="myynnissä merkitsee jokaisen ostettavissa olevan maa-alueen hintoineen ja kokoineen: myynnissä $&lt;100k ha&gt;5. sopimus merkitsee pellot, joilla on otettavissa oleva tai käynnissä oleva sopimus: sopimus sadonkorjuu, sopimus huber."/>
         <text name="searchables_help_map_filters_title" text="Suodattimet kartalla"/>

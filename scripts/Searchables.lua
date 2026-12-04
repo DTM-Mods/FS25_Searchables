@@ -252,7 +252,9 @@ Searchables.FILTER_KEYWORDS = {
     {word = "damage", kind = "damage", prefix = true, isWordToo = true},
     {word = "dirt", kind = "dirt", prefix = true, isWordToo = true},
 }
--- Longest first, so "needhp" is not read as "hp" and "kmh" not as "m"
+-- Longest first: a word is tried against "capacity" before "cap". parseFilter keeps the first split that makes a
+-- filter, and a shorter keyword inside a longer one leaves a rest that is no amount ("cap" + "acity>5"), so this only
+-- fixes the order the splits are tried in.
 table.sort(Searchables.FILTER_KEYWORDS, function(a, b)
     return #a.word > #b.word
 end)

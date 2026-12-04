@@ -53,3 +53,6 @@ the help state.
 - **MOD-030** The numbers the README, the modDesc description and the help state are the code's: the last five
   searches (BOX-030), two or more letters for the whole shop (SHOP-050), the nearest 40 get arrows and up to 500 get
   markers (MAP-020, MARK-001), the nearest 8 are listed (MAP-030) and the price per 1000 l (FIND-050).
+- **MOD-031** The README, the modDesc description (every language) and the help (every language) describe the map's
+  arrows and results list the way the code works: only the nearest 40 matches get an arrow, never "every match"
+  (MAP-020), and a result becomes the navigation target with a double-click, not with a later second click (MAP-031).

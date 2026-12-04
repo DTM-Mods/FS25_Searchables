@@ -16,7 +16,8 @@ is in FIND, the markers in MARK.
 - **MAP-010** The search runs 300 ms after the last change, so the arrows don't restart on every letter; the count
   then reads "<n> found" or "nothing found".
 - **MAP-011** Enter runs a waiting search at once and centers the map on the nearest marker.
-- **MAP-012** An empty box removes the markers and the count. A player without a farm (a spectator) gets no search.
+- **MAP-012** An empty box removes the markers and the count. A player without a farm (a spectator) gets no search,
+  and the box removes the markers and the count too, so a player who left their farm doesn't keep its markers.
 
 ## Arrows
 - **MAP-020** The nearest 40 markers get an arrow (`icon_arrow.dds`) in their kind's color (MARK-010), drawn farthest

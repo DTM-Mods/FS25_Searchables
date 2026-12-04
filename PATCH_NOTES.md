@@ -2,6 +2,12 @@
   <img src="https://raw.githubusercontent.com/DTM-Mods/.github/main/assets/patch-notes.jpg" alt="Patch notes" width="100%">
 </p>
 
+## 1.8.2.10
+
+- Fixed: the map help said to click a result again to make it your navigation target; it takes a double-click (within 0.4 s). The help now says so, in every language.
+- Fixed: a player without a farm (a spectator, or after leaving a farm) no longer keeps the old markers and count when searching on the map; the box clears them.
+- The description and the map help now say that only the nearest 40 matches get an arrow; the rest get a marker dot (up to 500).
+
 ## 1.8.2.9
 
 - Fixed: `sell <goods>` and `stored <goods>` on the map now leave out matches with a `-word`, as everywhere else (`sell wheat -mill`, `stored wheat -grain`). `sell` also takes price filters, compared with the price per 1000 l (`sell wheat $>400`); other filters find no selling point. The best price is still marked against every buyer.

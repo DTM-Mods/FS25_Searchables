@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Keresés az építési menüben"/>
         <text name="searchables_help_construction" text="A keresőmező az épületek listája mellett van. A gépelés egyszerre szűri az összes kategóriát és fület: siló, ház, üvegház. Az árszűrők és a megfizethető itt is működnek. Az épületeket a leírásuk és a termékeik alapján is megtalálja: a borsó minden olyan üzemet megtalál, amely borsót használ vagy gyárt."/>
         <text name="searchables_help_map_title" text="Keresés a térképen"/>
-        <text name="searchables_help_map_intro" text="Nyisd meg a térképet, és írj a felső mezőbe. Minden találat kap egy nyilat, amely összezsugorodva ráereszkedik. Az Enter a legközelebbi találatra állítja a térkép közepét."/>
+        <text name="searchables_help_map_intro" text="Nyisd meg a térképet, és írj a felső mezőbe. A 40 legközelebbi találat kap egy nyilat, amely összezsugorodva ráereszkedik. Az Enter a legközelebbi találatra állítja a térkép közepét."/>
         <text name="searchables_help_map_find_title" text="Mit találhatsz"/>
         <text name="searchables_help_map_find" text="A járműveidet (rendszám alapján is), bálákat, raklapokat, big bageket, épületeket, földeket és telkeket. Példák: traktor, gyapjú, bála, siló, saját."/>
         <text name="searchables_help_map_numbers_title" text="Számok és gazdák"/>
         <text name="searchables_help_map_numbers" text="Írj be egy számot, például 178, és megtalálod a 178-as földet vagy telket. Írd be egy NPC gazda nevét, és megtalálod azokat a földeket, amelyek még az övéi."/>
         <text name="searchables_help_map_list_title" text="Találati lista"/>
-        <text name="searchables_help_map_list" text="A legközelebbi találatok a keresőmező alatt jelennek meg a távolságukkal együtt. Kattints egyre, és odaugrik a térkép; kattints rá újra, és az lesz a navigációs célod."/>
+        <text name="searchables_help_map_list" text="A legközelebbi találatok a keresőmező alatt jelennek meg a távolságukkal együtt. Kattints egyre, és odaugrik a térkép; kattints rá duplán, és az lesz a navigációs célod."/>
         <text name="searchables_help_map_land_title" text="Föld és megbízások"/>
         <text name="searchables_help_map_land" text="Az eladó szó kijelöl minden telket, amelyet megvehetsz, árral és mérettel: eladó $&lt;100k ha&gt;5. A megbízás szó kijelöli azokat a földeket, ahol elvállalható vagy már folyamatban lévő megbízás van: megbízás betakarítás, megbízás huber."/>
         <text name="searchables_help_map_filters_title" text="Szűrők a térképen"/>

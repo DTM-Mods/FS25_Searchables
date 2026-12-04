@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="建造搜尋"/>
         <text name="searchables_help_construction" text="搜尋框位於建築清單旁邊。輸入後會同時篩選所有類別和分頁，例如：筒倉、房屋、溫室。價格篩選和「買得起」在這裡同樣可用。建築的說明和產品也會被搜尋：輸入「豌豆」可找到所有使用或生產豌豆的工廠。"/>
         <text name="searchables_help_map_title" text="地圖搜尋"/>
-        <text name="searchables_help_map_intro" text="開啟地圖，在上方的搜尋框中輸入。每個符合的項目都會出現一個箭頭，逐漸縮小並指向它。按 Enter 會將地圖中心移到最近的項目。"/>
+        <text name="searchables_help_map_intro" text="開啟地圖，在上方的搜尋框中輸入。最近的 40 個符合項目都會出現一個箭頭，逐漸縮小並指向它。按 Enter 會將地圖中心移到最近的項目。"/>
         <text name="searchables_help_map_find_title" text="可以找到什麼"/>
         <text name="searchables_help_map_find" text="你的車輛（也可依車牌搜尋）、草捆、棧板、太空袋、建築、田地和土地。例如：拖拉機、羊毛、草捆、筒倉、自有。"/>
         <text name="searchables_help_map_numbers_title" text="編號與農民"/>
         <text name="searchables_help_map_numbers" text="輸入數字（例如 178）可找到 178 號田地或土地。輸入 NPC 農民的名字可找到他們仍擁有的土地。"/>
         <text name="searchables_help_map_list_title" text="結果清單"/>
-        <text name="searchables_help_map_list" text="最近的符合項目會連同距離列在搜尋框下方。點擊一項會將地圖移到那裡；再點擊一次則設為導航目標。"/>
+        <text name="searchables_help_map_list" text="最近的符合項目會連同距離列在搜尋框下方。點擊一項會將地圖移到那裡；雙擊則設為導航目標。"/>
         <text name="searchables_help_map_land_title" text="土地與合約"/>
         <text name="searchables_help_map_land" text="「出售中」會標出所有可購買的土地，並顯示價格和面積，例如：出售中 $&lt;100k ha&gt;5。「合約」會標出有可接受或進行中合約的田地，例如：合約 收穫、合約 huber。"/>
         <text name="searchables_help_map_filters_title" text="地圖上的篩選"/>

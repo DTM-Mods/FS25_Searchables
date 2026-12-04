@@ -10,7 +10,7 @@ Resubmission after the rejection of 1.8.2.5 (2026-11-17, "initial quick assessme
 | Title English | Searchables |
 | Title German | Searchables |
 | Title French | Searchables |
-| Version | the `<version>` of that release's modDesc.xml (1.8.2.7 once the new icon is in) |
+| Version | the `<version>` of that release's modDesc.xml (1.8.2.10 now) |
 | Author | DTM Mods, Fennell |
 | Manufacturer | Lizard |
 | Category 1 | Gameplay |
@@ -52,7 +52,7 @@ Map:
 - Fields show their crop and what they need: search "wheat ready", "lime" or "fertilize".
 - "sell wheat" marks every selling point that buys wheat, with its price; the best price is marked.
 - "for sale $<100k ha>5" finds land to buy; "contract" finds fields with contracts; "wool l>1000" finds big pallets.
-- Every match gets an arrow that shrinks down onto it, and the nearest are listed under the box: click one to go there.
+- The nearest 40 matches get an arrow that shrinks down onto them, and the nearest are listed under the box: click one to go there.
 
 - Your vehicles (fuel<20, damaged, helper, leased), animal pens running low, production points (missing, full) and "stored wheat".
 
@@ -82,7 +82,7 @@ Karte:
 - Felder zeigen ihre Frucht und was sie brauchen: "weizen erntereif", "kalk" oder "dünger" suchen.
 - "verkaufen weizen" markiert jede Verkaufsstelle, die Weizen kauft, mit Preis; der beste Preis ist markiert.
 - "zu verkaufen $<100k ha>5" findet Land zum Kaufen; "auftrag" findet Felder mit Aufträgen; "wolle l>1000" findet große Paletten.
-- Jeder Treffer bekommt einen Pfeil, der auf ihn zuläuft, und die nächsten stehen unter dem Suchfeld: Klick darauf führt hin.
+- Die 40 nächsten Treffer bekommen je einen Pfeil, der auf sie zuläuft, und die nächsten stehen unter dem Suchfeld: Klick darauf führt hin.
 
 - Eigene Fahrzeuge (fuel<20, Schaden, Helfer, geleast), Ställe mit Mangel, Produktionen (fehlt, voll) und "gelagert weizen".
 
@@ -112,7 +112,7 @@ Carte :
 - Les champs affichent leur culture et ce dont ils ont besoin : cherchez « blé prêt », « chaux » ou « engrais ».
 - « vendre blé » marque chaque point de vente qui achète du blé, avec son prix ; le meilleur prix est signalé.
 - « à vendre $<100k ha>5 » trouve des terres à acheter ; « contrat » trouve les champs avec un contrat ; « laine l>1000 » trouve les grosses palettes.
-- Chaque résultat reçoit une flèche qui se resserre sur lui, et les plus proches sont listés sous le champ : cliquez pour y aller.
+- Les 40 résultats les plus proches reçoivent une flèche qui se resserre sur eux, et les plus proches sont listés sous le champ : cliquez pour y aller.
 
 - Vos véhicules (fuel<20, dégâts, ouvrier, en location), les enclos qui manquent de quelque chose, les productions (manque, plein) et « stocké blé ».
 
@@ -128,7 +128,7 @@ The form descriptions have no changelog: this is the mod's first ModHub release.
 ```text
 Script mod: search boxes for the shop, the construction menu, the map and Settings > Controls. No vehicles or placeables; the only images are the mod icon and two small map markers.
 
-Version 1.8.2.6, not 1.0.0.0: the mod was first released publicly on our GitHub (as "Searchables", from version 1.6.0.0 on 15 October 2026) and has been updated there since, so players who already have it get this version as an update. The zip is named FS25_DTMSearchables because FS25_Searchables is already taken on ModHub.
+Version 1.8.2.10, not 1.0.0.0: the mod was first released publicly on our GitHub (as "Searchables", from version 1.6.0.0 on 15 October 2026) and has been updated there since, so players who already have it get this version as an update. The zip is named FS25_DTMSearchables because FS25_Searchables is already taken on ModHub.
 
 descVersion 116, checked with TestRunner 0.9.24: PASS. Multiplayer: in use on our dedicated server. The search runs on each player's own game; nothing is synced and nothing is written to the savegame (only the last few searches are kept in modSettings). No other mods required.
 

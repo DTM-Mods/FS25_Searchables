@@ -85,13 +85,13 @@
         <text name="searchables_help_construction_title" text="Sök i byggmenyn"/>
         <text name="searchables_help_construction" text="Sökrutan sitter bredvid listan med byggnader. Det du skriver filtrerar alla kategorier och flikar på en gång: silo, hus, växthus. Prisfilter och överkomligt fungerar här också. Byggnader matchar även sin beskrivning och sina produkter: ärtor hittar alla fabriker som använder eller tillverkar ärtor."/>
         <text name="searchables_help_map_title" text="Sök på kartan"/>
-        <text name="searchables_help_map_intro" text="Öppna kartan och skriv i rutan högst upp. Varje träff får en pil som krymper ner över den. Enter centrerar kartan på den närmaste."/>
+        <text name="searchables_help_map_intro" text="Öppna kartan och skriv i rutan högst upp. De 40 närmaste träffarna får en pil som krymper ner över dem. Enter centrerar kartan på den närmaste."/>
         <text name="searchables_help_map_find_title" text="Vad du kan hitta"/>
         <text name="searchables_help_map_find" text="Dina fordon (även på registreringsnummer), balar, pallar, big bags, byggnader, fält och marker. Exempel: traktor, ull, rundbal, silo, eget."/>
         <text name="searchables_help_map_numbers_title" text="Nummer och bönder"/>
         <text name="searchables_help_map_numbers" text="Skriv ett nummer som 178 för att hitta fält eller mark 178. Skriv namnet på en NPC-bonde för att hitta marken som bonden fortfarande äger."/>
         <text name="searchables_help_map_list_title" text="Resultatlista"/>
-        <text name="searchables_help_map_list" text="De närmaste träffarna listas under sökrutan med sitt avstånd. Klicka på en för att flytta kartan dit; klicka på den igen för att göra den till ditt navigeringsmål."/>
+        <text name="searchables_help_map_list" text="De närmaste träffarna listas under sökrutan med sitt avstånd. Klicka på en för att flytta kartan dit; dubbelklicka på den för att göra den till ditt navigeringsmål."/>
         <text name="searchables_help_map_land_title" text="Mark och kontrakt"/>
         <text name="searchables_help_map_land" text="till salu markerar all mark som du kan köpa, med pris och storlek: till salu $&lt;100k ha&gt;5. kontrakt markerar fält med ett kontrakt som du kan ta eller arbetar med: kontrakt skörd, kontrakt huber."/>
         <text name="searchables_help_map_filters_title" text="Filter på kartan"/>
