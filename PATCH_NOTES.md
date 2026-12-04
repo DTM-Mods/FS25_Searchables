@@ -2,6 +2,11 @@
   <img src="https://raw.githubusercontent.com/DTM-Mods/.github/main/assets/patch-notes.jpg" alt="Patch notes" width="100%">
 </p>
 
+## 1.8.2.9
+
+- Fixed: `sell <goods>` and `stored <goods>` on the map now leave out matches with a `-word`, as everywhere else (`sell wheat -mill`, `stored wheat -grain`). `sell` also takes price filters, compared with the price per 1000 l (`sell wheat $>400`); other filters find no selling point. The best price is still marked against every buyer.
+- Fixed: `wmsGoto` with something the farm doesn't have (e.g. `wmsGoto milk`) or a bad farm id now answers with the error. Before, it set the nearest marker of an earlier search as the target and answered "Target set".
+
 ## 1.8.2.8
 
 - Fix: model names such as T7, 6M or L 538 are found by name. The short units t, l and m only act as weight, capacity and width filters with a comparison or a range (`t>7`, `l<700`, `6-9m`); `12m`, `10t` and `30000l` on their own are now search words (use `width=12`, `t=10`, `l=30000`).

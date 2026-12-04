@@ -43,7 +43,9 @@ are in English only.
   markers; without an argument it answers its usage.
 - **CMD-016** `wmsHide` removes the markers and answers "Removed <n> map marker(s)."
 - **CMD-017** `wmsGoto <fillType|ALL|LEFTOVERS|EMPTY> [farmId]` marks like `wmsShow` and makes the nearest the map
-  target: "Target set: <name> at <location>."; without an argument it answers its usage.
+  target: "Target set: <name> at <location>."; without an argument it answers its usage. When `wmsShow` would answer
+  an error (a bad farm id, no farm, nothing of that kind) or "No <what> to show.", `wmsGoto` gives that answer and
+  sets no target; after an error the markers already on the map stay as they are.
 - **CMD-018** `wmsTarget [n]` makes the n-th marker (1 without a number; numbered as `wmsFind` prints them) the map
   target; without markers it answers "No markers. Use wmsFind or wmsShow first.", for a number out of range
   "Pick a number from 1 to <n>."

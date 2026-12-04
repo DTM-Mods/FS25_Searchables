@@ -433,23 +433,21 @@ function WheresMyStuff.removeHotspots()
     WheresMyStuff.searchQuery = nil
 end
 
-function WheresMyStuff:consoleShow(selectionArg, farmIdArg)
-    if selectionArg == nil or selectionArg == "" then
-        return "Usage: wmsShow <fillType|ALL|LEFTOVERS|EMPTY> [farmId]   e.g. wmsShow WOOL"
-    end
-
+-- Marks the selection (wmsShow, wmsGoto). Returns the answer and whether new markers were placed: an error
+-- (bad farm id, nothing of that kind) leaves the old markers as they are.
+function WheresMyStuff.markSelection(selectionArg, farmIdArg)
     local farmId, err = WheresMyStuff.resolveFarmId(farmIdArg)
     if farmId == nil then
-        return err
+        return err, false
     end
 
     local items, label = WheresMyStuff.selectItems(selectionArg, farmId)
     if items == nil then
-        return label
+        return label, false
     end
     if #items == 0 then
         WheresMyStuff.removeHotspots()
-        return string.format("No %s to show.", label)
+        return string.format("No %s to show.", label), false
     end
 
     local hotspots, skipped = WheresMyStuff.showHotspots(items)
@@ -457,7 +455,16 @@ function WheresMyStuff:consoleShow(selectionArg, farmIdArg)
     if skipped > 0 then
         result = result .. string.format(" %d farthest left out (limit %d).", skipped, WheresMyStuff.MAX_HOTSPOTS)
     end
-    return result .. " Use 'wmsHide' to clear."
+    return result .. " Use 'wmsHide' to clear.", true
+end
+
+function WheresMyStuff:consoleShow(selectionArg, farmIdArg)
+    if selectionArg == nil or selectionArg == "" then
+        return "Usage: wmsShow <fillType|ALL|LEFTOVERS|EMPTY> [farmId]   e.g. wmsShow WOOL"
+    end
+
+    local result = WheresMyStuff.markSelection(selectionArg, farmIdArg)
+    return result
 end
 
 function WheresMyStuff:consoleHide()
@@ -472,9 +479,10 @@ function WheresMyStuff:consoleGoto(selectionArg, farmIdArg)
         return "Usage: wmsGoto <fillType|ALL|LEFTOVERS|EMPTY> [farmId]   e.g. wmsGoto LEFTOVERS"
     end
 
-    local result = WheresMyStuff:consoleShow(selectionArg, farmIdArg)
+    -- only a marker this call placed: after an error the old markers are still there
+    local result, marked = WheresMyStuff.markSelection(selectionArg, farmIdArg)
     local nearest = WheresMyStuff.hotspots[1]
-    if nearest == nil then
+    if not marked or nearest == nil then
         return result
     end
 
@@ -1074,8 +1082,11 @@ function WheresMyStuff.searchSellPoints(words)
                 name = string.format("%s (%s)", name, Searchables.getText("searchables_bestPrice"))
             end
             local x, _, z = getWorldTranslation(node)
-            table.insert(results, WheresMyStuff.newResult(WheresMyStuff.KIND_SELL_POINT, name,
-                Searchables.getText("searchables_kind_sellPoint"), node, x, z, tostring(offer.fillType.name), stationName))
+            local result = WheresMyStuff.newResult(WheresMyStuff.KIND_SELL_POINT, name,
+                Searchables.getText("searchables_kind_sellPoint"), node, x, z, tostring(offer.fillType.name), stationName)
+            -- what price filters compare: the price per 1000 l the name shows
+            result.price = offer.price
+            table.insert(results, result)
         end
     end
     return results
@@ -1273,16 +1284,23 @@ function WheresMyStuff.search(text, farmId)
     local sellIndex = not isForSale and WheresMyStuff.findSellWord(words) or nil
     if sellIndex ~= nil then
         table.remove(words, sellIndex)
-        return WheresMyStuff.searchSellPoints(words)
+        -- left-out words and filters work here too ("sell wheat -mill", "sell wheat $>400": the price per 1000 l)
+        local offers = {}
+        for _, result in ipairs(WheresMyStuff.searchSellPoints(words)) do
+            if WheresMyStuff.matchesSearch(result, {}, filters, excludes) then
+                table.insert(offers, result)
+            end
+        end
+        return offers
     end
 
-    -- "stored wheat": where the farm keeps it, with how much ("stored wheat l>10000")
+    -- "stored wheat": where the farm keeps it, with how much ("stored wheat l>10000", "stored wheat -grain")
     local storedIndex = WheresMyStuff.findStoredWord(words)
     if storedIndex ~= nil then
         table.remove(words, storedIndex)
         local stored = {}
         for _, result in ipairs(WheresMyStuff.searchStorages(words, farmId)) do
-            if WheresMyStuff.matchesSearch(result, {}, filters) then
+            if WheresMyStuff.matchesSearch(result, {}, filters, excludes) then
                 table.insert(stored, result)
             end
         end

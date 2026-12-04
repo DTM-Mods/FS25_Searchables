@@ -2819,11 +2819,16 @@ def test_find_storage_and_selling_details():
         TEXTS.searchables_forSale = "zu verkaufen"
         eq(found("zu verkaufen $<100k"), "Property 12 (zu verkaufen, $80000, 6.4 ha)", "FIND-052 FIND-070 the translated 'for sale'")
         eq(found("sell wheat for sale"), "", "FIND-052 'for sale' turns off the selling search")
-        -- filters and left-out words don't apply to a selling search, left-out words not to a storage search
-        local bothBuyers = "Grain Elevator: Wheat $250 / 1000 l | Mill: Wheat $500 / 1000 l (best price)"
-        eq(found("sell wheat -mill"), bothBuyers, "FIND-050 left-out words don't apply to selling")
-        eq(found("sell wheat $<300"), bothBuyers, "FIND-050 filters don't apply to selling")
-        eq(found("stored wheat -grain"), "Grain Silo: Wheat 25,000 l", "FIND-040 left-out words don't apply to storage")
+        -- left-out words and filters work in a selling search, left-out words in a storage search
+        eq(found("sell wheat -mill"), "Grain Elevator: Wheat $250 / 1000 l", "FIND-050 left-out words leave out offers")
+        eq(found("sell wheat -mill -elevator"), "", "FIND-050 every left-out word counts")
+        eq(found("sell wheat $<300"), "Grain Elevator: Wheat $250 / 1000 l", "FIND-050 a price filter compares the price per 1000 l")
+        eq(found("sell wheat $>400"), "Mill: Wheat $500 / 1000 l (best price)", "FIND-050 FIND-051 a price filter the other way")
+        eq(found("sell $>1000"), "Grain Elevator: Wool $1500 / 1000 l (best price)", "FIND-050 a price filter on everything sold")
+        eq(found("sell wheat hp>200"), "", "FIND-050 a filter a selling point has no value for finds no offer")
+        eq(found("sell wheat -mill $<1000"), "Grain Elevator: Wheat $250 / 1000 l", "FIND-050 left-out words and filters together")
+        eq(found("stored wheat -grain"), "", "FIND-040 left-out words leave out storages")
+        eq(found("stored wheat -oats"), "Grain Silo: Wheat 25,000 l", "FIND-040 a left-out word the entry doesn't have keeps it")
     ''')
 
 
@@ -3054,6 +3059,14 @@ def test_console_wms_commands():
         WheresMyStuff:consoleShow("wool")
         eq(WheresMyStuff:consoleTarget(), "Target set: Wool (Pallet) - 500 L at Off farmland.", "CMD-018 the first without a number")
         eq(WheresMyStuff:consoleTarget("abc"), "Pick a number from 1 to 2.", "CMD-018 not a number")
+        -- an error is the answer, never "Target set" on a marker of an earlier search
+        MAP_TARGET = nil
+        eq(WheresMyStuff:consoleGoto("milk"), "Farm 1 has nothing of 'milk'. Run wmsSummary to see fill type names.",
+            "CMD-017 wmsGoto of something the farm doesn't have answers wmsShow's error")
+        eq(MAP_TARGET, nil, "CMD-017 and sets no target")
+        eq(#WheresMyStuff.hotspots, 2, "CMD-017 the markers already on the map stay")
+        eq(WheresMyStuff:consoleGoto("wool", "x"), "Invalid farm id 'x'", "CMD-011 CMD-017 wmsGoto with a bad farm id")
+        eq(MAP_TARGET, nil, "CMD-017 a bad farm id sets no target")
 
         eq(WheresMyStuff:consoleFind(), "Usage: wmsFind <text>   e.g. wmsFind fendt, wmsFind wool, wmsFind silo, wmsFind field 12", "CMD-019 usage")
         PRINTED = {}
